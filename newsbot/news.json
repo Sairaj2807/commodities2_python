@@ -1,0 +1,16 @@
+{
+    "scraped_on_date": "19-11-2025",
+    "scraped_on_time": "12:50:59",
+    "total_news": 2,
+    "news": [{
+            "title": "Gold recovers from session lows despite intraday weakness",
+            "source_text": "Kitco",
+            "source_url": "https://www.kitco.com/opinion/2025-11-18/gold-recovers-session-lows-despite-intraday-weakness"
+        },
+        {
+            "title": "Gold, silver weaker but up from session lows",
+            "source_text": "Kitco",
+            "source_url": "https://www.kitco.com/news/article/2025-11-18/gold-silver-weaker-session-lows"
+        }
+    ]
+}
